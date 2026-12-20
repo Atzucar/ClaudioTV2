@@ -1,228 +1,5 @@
 [
   {
-    "id": "753940646",
-    "title": "Columbus – Los Ángeles",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "no_links",
-    "competition": "",
-    "category": "Hockey",
-    "links": []
-  },
-  {
-    "id": "753940647",
-    "title": "Winnipeg – Dallas",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "no_links",
-    "competition": "",
-    "category": "Hockey",
-    "links": []
-  },
-  {
-    "id": "753940648",
-    "title": "Minnesota – Montreal",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "no_links",
-    "competition": "",
-    "category": "Hockey",
-    "links": []
-  },
-  {
-    "id": "753940649",
-    "title": "Toronto – Tampa Bay",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "no_links",
-    "competition": "",
-    "category": "Hockey",
-    "links": []
-  },
-  {
-    "id": "753940650",
-    "title": "Washington – San Luis",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "available",
-    "competition": "",
-    "category": "Hockey",
-    "links": [
-      {
-        "name": "AceStream 1",
-        "url": "acestream://d6f0a6377c31f68b1c1c071e0a8f9f105a455867",
-        "quality": null,
-        "language": null
-      }
-    ]
-  },
-  {
-    "id": "753940498",
-    "title": "Atlanta – Orlando",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "no_links",
-    "competition": "",
-    "category": "Baloncesto",
-    "links": []
-  },
-  {
-    "id": "754094063",
-    "title": "Dallas – Chicago",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "no_links",
-    "competition": "",
-    "category": "Baloncesto",
-    "links": []
-  },
-  {
-    "id": "754245441",
-    "title": "Denver – LA Lakers",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "no_links",
-    "competition": "",
-    "category": "Baloncesto",
-    "links": []
-  },
-  {
-    "id": "797016257",
-    "title": "Global Youth",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "no_links",
-    "competition": "",
-    "category": "Otros",
-    "links": []
-  },
-  {
-    "id": "753941113",
-    "title": "Belleville Senators – Utica Comets",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "no_links",
-    "competition": "",
-    "category": "Hockey",
-    "links": []
-  },
-  {
-    "id": "753941114",
-    "title": "Cleveland Monsters – Syracuse Crunch",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "no_links",
-    "competition": "",
-    "category": "Hockey",
-    "links": []
-  },
-  {
-    "id": "753941115",
-    "title": "Iowa Wild – Lehigh Valley Phantoms",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "no_links",
-    "competition": "",
-    "category": "Hockey",
-    "links": []
-  },
-  {
-    "id": "753941116",
-    "title": "Grand Rapids Griffins – Milwaukee",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "no_links",
-    "competition": "",
-    "category": "Hockey",
-    "links": []
-  },
-  {
-    "id": "753941117",
-    "title": "Hershey Bears – Wilkes-Barre/Scranton",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "no_links",
-    "competition": "",
-    "category": "Hockey",
-    "links": []
-  },
-  {
-    "id": "788698695",
-    "title": "Owen Sound Attack – Sudbury Wolves",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "no_links",
-    "competition": "",
-    "category": "Hockey",
-    "links": []
-  },
-  {
-    "id": "753940013",
-    "title": "Moose Jaw Warriors – Regina Pats",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "no_links",
-    "competition": "",
-    "category": "Hockey",
-    "links": []
-  },
-  {
-    "id": "782516792",
-    "title": "Barueri (M) – Osasco (M)",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "available",
-    "competition": "",
-    "category": "Voleibol",
-    "links": [
-      {
-        "name": "AceStream 1",
-        "url": "acestream://dec96c86080c26ddf667ea90adfb513a40007a0b",
-        "quality": null,
-        "language": null
-      }
-    ]
-  },
-  {
-    "id": "797394741",
-    "title": "TATA Steel World 25K Kolkata 2026",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "no_links",
-    "competition": "",
-    "category": "Otros",
-    "links": []
-  },
-  {
-    "id": "753952898",
-    "title": "Providence Bruins – Hartford Wolf Pack",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "no_links",
-    "competition": "",
-    "category": "Hockey",
-    "links": []
-  },
-  {
     "id": "797079466",
     "title": "Australia – Nueva Zelanda",
     "type": "evento",
@@ -241,103 +18,19 @@
     ]
   },
   {
-    "id": "797360195",
-    "title": "Adrian Curiel – Pedro Guevara",
+    "id": "782516804",
+    "title": "Sri Lanka (M) – Australia (M)",
     "type": "evento",
     "time": "",
     "start_at": null,
     "status": "no_links",
     "competition": "",
-    "category": "Otros",
+    "category": "Cricket",
     "links": []
   },
   {
-    "id": "754094742",
-    "title": "Texas Stars – Chicago Wolves",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "no_links",
-    "competition": "",
-    "category": "Hockey",
-    "links": []
-  },
-  {
-    "id": "796986763",
-    "title": "All Elite Wrestling AEW",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "no_links",
-    "competition": "",
-    "category": "Otros",
-    "links": []
-  },
-  {
-    "id": "786489507",
-    "title": "Managua – Real Estelí",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "no_links",
-    "competition": "",
-    "category": "Fútbol",
-    "links": []
-  },
-  {
-    "id": "797362300",
-    "title": "Bare Knuckle",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "no_links",
-    "competition": "",
-    "category": "Otros",
-    "links": []
-  },
-  {
-    "id": "754102535",
-    "title": "Colorado Eagles – Tucson Roadrunners",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "no_links",
-    "competition": "",
-    "category": "Hockey",
-    "links": []
-  },
-  {
-    "id": "754101446",
-    "title": "Kelowna Rockets – Wenatchee Wild",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "no_links",
-    "competition": "",
-    "category": "Hockey",
-    "links": []
-  },
-  {
-    "id": "784231833",
-    "title": "Buffalo Bills – Chicago Bears",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "available",
-    "competition": "",
-    "category": "Fútbol",
-    "links": [
-      {
-        "name": "AceStream 1",
-        "url": "acestream://edb507e38394d614c9ff55805c9d354ae13210bc",
-        "quality": null,
-        "language": null
-      }
-    ]
-  },
-  {
-    "id": "797406499",
-    "title": "Greensboro Swarm – San Diego Clippers",
+    "id": "782846972",
+    "title": "New Taipei Kings – Hsinchu Jko Lioneers",
     "type": "evento",
     "time": "",
     "start_at": null,
@@ -347,8 +40,8 @@
     "links": []
   },
   {
-    "id": "788500065",
-    "title": "Alemania U20 – Letonia U20",
+    "id": "754979944",
+    "title": "Omskiye Yastreby – Krasnoyarskiye Rysi",
     "type": "evento",
     "time": "",
     "start_at": null,
@@ -358,8 +51,8 @@
     "links": []
   },
   {
-    "id": "754246037",
-    "title": "Henderson Silver Knights – Ontario Reign",
+    "id": "791821308",
+    "title": "Jas Batyr (Youth) – Aqtobe (Juvenil)",
     "type": "evento",
     "time": "",
     "start_at": null,
@@ -369,30 +62,8 @@
     "links": []
   },
   {
-    "id": "754246038",
-    "title": "San Diego Gulls – Coachella Valley",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "no_links",
-    "competition": "",
-    "category": "Hockey",
-    "links": []
-  },
-  {
-    "id": "797374920",
-    "title": "Cage Fury FC",
-    "type": "evento",
-    "time": "",
-    "start_at": null,
-    "status": "no_links",
-    "competition": "",
-    "category": "Otros",
-    "links": []
-  },
-  {
-    "id": "754243821",
-    "title": "Wellington Phoenix (M) – Brisbane Roar (M)",
+    "id": "754828639",
+    "title": "Adelaida United – Newcastle Jets",
     "type": "evento",
     "time": "",
     "start_at": null,
@@ -409,47 +80,253 @@
     ]
   },
   {
-    "id": "797362298",
-    "title": "Sydney Flames (M) – Perth Lynx (M)",
+    "id": "798002416",
+    "title": "Sudáfrica – Inglaterra",
+    "type": "evento",
+    "time": "",
+    "start_at": null,
+    "status": "available",
+    "competition": "",
+    "category": "Cricket",
+    "links": [
+      {
+        "name": "AceStream 1",
+        "url": "acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e",
+        "quality": null,
+        "language": null
+      },
+      {
+        "name": "AceStream 2",
+        "url": "acestream://6d95e4b0893e155cc674b84e0763150c445d3ddd",
+        "quality": null,
+        "language": null
+      }
+    ]
+  },
+  {
+    "id": "792532172",
+    "title": "Surgut – KPRF",
+    "type": "evento",
+    "time": "",
+    "start_at": null,
+    "status": "available",
+    "competition": "",
+    "category": "Otros",
+    "links": [
+      {
+        "name": "AceStream 1",
+        "url": "acestream://ef9c77bd94783448b8edb552109f5f15b2bd82d1",
+        "quality": null,
+        "language": null
+      }
+    ]
+  },
+  {
+    "id": "794837067",
+    "title": "Alashkert – Athletic Yerevan",
     "type": "evento",
     "time": "",
     "start_at": null,
     "status": "no_links",
-    "competition": "",
-    "category": "Baloncesto",
+    "competition": "Premier League",
+    "category": "Fútbol",
     "links": []
   },
   {
-    "id": "754256313",
-    "title": "Spokane Chiefs – Tri-City Americans",
+    "id": "788492979",
+    "title": "Dolphins – Titans",
     "type": "evento",
     "time": "",
     "start_at": null,
     "status": "no_links",
     "competition": "",
-    "category": "Hockey",
+    "category": "Cricket",
     "links": []
   },
   {
-    "id": "754393267",
-    "title": "Vancouver – San José",
+    "id": "788492981",
+    "title": "North West – Knights",
     "type": "evento",
     "time": "",
     "start_at": null,
     "status": "no_links",
     "competition": "",
-    "category": "Hockey",
+    "category": "Cricket",
     "links": []
   },
   {
-    "id": "754416177",
-    "title": "Bakersfield Condors – San José Barracuda",
+    "id": "788492982",
+    "title": "Rocks – Lions",
     "type": "evento",
     "time": "",
     "start_at": null,
     "status": "no_links",
     "competition": "",
-    "category": "Hockey",
+    "category": "Cricket",
+    "links": []
+  },
+  {
+    "id": "788492984",
+    "title": "Warriors – Western Province",
+    "type": "evento",
+    "time": "",
+    "start_at": null,
+    "status": "no_links",
+    "competition": "",
+    "category": "Cricket",
+    "links": []
+  },
+  {
+    "id": "788608949",
+    "title": "Alemania U17 (M) – Francia U17 (W)",
+    "type": "evento",
+    "time": "",
+    "start_at": null,
+    "status": "no_links",
+    "competition": "",
+    "category": "Voleibol",
+    "links": []
+  },
+  {
+    "id": "782566463",
+    "title": "Copa del Mundo, Sankt Moritz",
+    "type": "evento",
+    "time": "",
+    "start_at": null,
+    "status": "available",
+    "competition": "",
+    "category": "Otros",
+    "links": [
+      {
+        "name": "AceStream 1",
+        "url": "acestream://d63d8a57cf471394bfa9f619bbd68b01ae27a801",
+        "quality": null,
+        "language": null
+      },
+      {
+        "name": "AceStream 2",
+        "url": "acestream://1b0bc4d4dcd609d3c092712e721392b199f50a62",
+        "quality": null,
+        "language": null
+      },
+      {
+        "name": "AceStream 3",
+        "url": "acestream://314eb626864faf52e01624361bd6906b5406127f",
+        "quality": null,
+        "language": null
+      },
+      {
+        "name": "AceStream 4",
+        "url": "acestream://b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
+        "quality": null,
+        "language": null
+      }
+    ]
+  },
+  {
+    "id": "791533544",
+    "title": "Perth Scorchers – Hobart Hurricanes",
+    "type": "evento",
+    "time": "",
+    "start_at": null,
+    "status": "available",
+    "competition": "",
+    "category": "Cricket",
+    "links": [
+      {
+        "name": "AceStream 1",
+        "url": "acestream://d317a003e8047da2c36a2a2bb2289578c9a3b79c",
+        "quality": null,
+        "language": null
+      }
+    ]
+  },
+  {
+    "id": "782693921",
+    "title": "Copa del Mundo, Yanqing",
+    "type": "evento",
+    "time": "",
+    "start_at": null,
+    "status": "available",
+    "competition": "",
+    "category": "Otros",
+    "links": [
+      {
+        "name": "AceStream 1",
+        "url": "acestream://5f966c123759de46dff29c379266b7a403452033",
+        "quality": null,
+        "language": null
+      },
+      {
+        "name": "AceStream 2",
+        "url": "acestream://6176281b9c46a5621a0e88524f8dc621f173b8e0",
+        "quality": null,
+        "language": null
+      },
+      {
+        "name": "AceStream 3",
+        "url": "acestream://7aa9cc819c6fa781dea6b4de3aa5393258b766d8",
+        "quality": null,
+        "language": null
+      },
+      {
+        "name": "AceStream 4",
+        "url": "acestream://ac675c82d6dfd4a201532c18b42e48dacb7c32c6",
+        "quality": null,
+        "language": null
+      }
+    ]
+  },
+  {
+    "id": "799492478",
+    "title": "Zhaiyk – Burevestnik Almaty",
+    "type": "evento",
+    "time": "",
+    "start_at": null,
+    "status": "no_links",
+    "competition": "",
+    "category": "Voleibol",
+    "links": []
+  },
+  {
+    "id": "782724907",
+    "title": "Copa del Mundo, Cortina d'Ampezzo",
+    "type": "evento",
+    "time": "",
+    "start_at": null,
+    "status": "available",
+    "competition": "",
+    "category": "Otros",
+    "links": [
+      {
+        "name": "AceStream 1",
+        "url": "acestream://92b6ba09dae4bbb8a67a405125d08ca8d15380ee",
+        "quality": null,
+        "language": null
+      },
+      {
+        "name": "AceStream 2",
+        "url": "acestream://a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
+        "quality": null,
+        "language": null
+      },
+      {
+        "name": "AceStream 3",
+        "url": "acestream://fc5089d8e1519872fdf951779ccbca913acc9bce",
+        "quality": null,
+        "language": null
+      }
+    ]
+  },
+  {
+    "id": "752602214",
+    "title": "AmaZulu – Kruger United",
+    "type": "evento",
+    "time": "",
+    "start_at": null,
+    "status": "no_links",
+    "competition": "",
+    "category": "Fútbol",
     "links": []
   },
   {
